@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shiven Services</title>
+<meta name="claude:search" content="Business website for Shiven Services, a trading-technology studio that builds Python trading engines on Fyers and Zerodha APIs for Indian F&O markets. Visitors read about its services, how the Shiven Deploy managed algorithm hosting works, join the early-access waitlist or get in touch by email. White and ink design with a yellow highlight and an illustrated trading terminal.">
+<meta name="description" content="Shiven Services builds production-grade Python trading engines integrated with Fyers and Zerodha, and runs managed algorithm hosting for retail F&O traders in India.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#4b5560,#a3adb8);
+--line:light-dark(#dfe3e8,#2a323b);--panel:light-dark(#f4f6f8,#171d23);--y:#ffd84a;--yink:#101418;--slate:light-dark(#101418,#0a0d10)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img,svg{max-width:100%}
+h1,h2,h3{line-height:1.08;margin:0;font-weight:800;letter-spacing:-.02em}
+h1{font-size:clamp(34px,5vw,54px)}
+h2{font-size:clamp(28px,3.6vw,42px)}
+h3{font-size:20px;font-weight:700}
+p{margin:0;max-width:64ch}
+.band{padding-block:clamp(40px,6vw,88px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.btn.pri{background:var(--y);color:var(--yink);border-color:var(--y)}
+.btn.pri:hover{filter:brightness(.95)}
+.btn.sec:hover{background:var(--ink);color:var(--bg)}
+a:focus-visible,.btn:focus-visible,summary:focus-visible{outline:3px solid var(--y);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;text-decoration:none}
+.logo svg{width:30px;height:30px}
+nav{display:flex;gap:22px;margin-left:auto;flex-wrap:wrap}
+nav a{text-decoration:none;font-weight:500;color:var(--mute)}
+nav a:hover{color:var(--ink)}
+header .btn{min-height:42px;padding:0 16px}
+@media(max-width:760px){nav{display:none}header .btn{margin-left:auto}}
+
+/* hero */
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.hero p.lead{font-size:clamp(17px,1.6vw,19px);color:var(--mute);margin-top:20px}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:28px;padding:0;list-style:none}
+.chips li{border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:14px;color:var(--mute)}
+.term{background:var(--slate);border-radius:18px;padding:0;box-shadow:0 30px 60px -30px rgb(0 0 0/.45);overflow:hidden;color:#e6ebf0}
+.term svg{display:block;width:100%;height:auto}
+.note{font-size:13px;color:var(--mute);margin-top:10px}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;border-top:2px solid var(--ink);margin-top:40px}
+.svc article{padding:28px 28px 28px 0;border-right:1px solid var(--line)}
+.svc article+article{padding-left:28px}
+.svc article:last-child{border-right:0}
+.svc .ic{width:44px;height:44px;margin-bottom:18px}
+.svc p{color:var(--mute);margin-top:10px}
+.svc ul{margin:16px 0 0;padding-left:18px;color:var(--mute)}
+@media(max-width:860px){.svc{grid-template-columns:minmax(0,1fr)}.svc article,.svc article+article{padding:24px 0;border-right:0;border-bottom:1px solid var(--line)}}
+
+/* deploy band */
+.deploy{background:var(--y);color:var(--yink)}
+.deploy .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.deploy p{margin-top:16px}
+.big{font-size:clamp(64px,10vw,128px);font-weight:800;line-height:.9;letter-spacing:-.04em}
+.offer{border-top:2px solid var(--yink);padding-top:20px}
+.offer p{font-size:18px;font-weight:500}
+.deploy .btn{border-color:var(--yink);background:var(--yink);color:var(--y);margin-top:26px}
+.deploy .btn:hover{filter:none;opacity:.88}
+.deploy .btn:focus-visible{outline-color:var(--yink)}
+.steps{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:0}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:16px 0;border-top:1px solid rgb(16 20 24/.25)}
+.steps b{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;border:2px solid var(--yink);font-weight:800}
+.steps span strong{display:block}
+@media(max-width:860px){.deploy .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* stack */
+.stackrow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:36px}
+.stackrow div{background:var(--panel);border-radius:14px;padding:22px}
+.stackrow strong{display:block;font-size:22px}
+.stackrow span{color:var(--mute);font-size:15px}
+@media(max-width:860px){.stackrow{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* faq */
+.faq .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:clamp(24px,5vw,72px)}
+details{border-top:1px solid var(--line);padding:4px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;font-size:18px;padding:16px 0;min-height:44px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1}
+details[open] summary::after{content:"−"}
+details p{color:var(--mute);padding-bottom:18px}
+@media(max-width:860px){.faq .wrap{grid-template-columns:minmax(0,1fr)}}
+
+/* footer */
+footer{background:var(--slate);color:#c9d1d9}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+footer h3{color:#fff;font-size:16px;margin-bottom:12px}
+footer a{color:#fff}
+footer .logo{color:#fff}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.risk{grid-column:1/-1;border-top:1px solid #2a323b;padding-top:24px;font-size:13px;color:#98a3ae;max-width:none}
+.risk p{max-width:110ch}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="Shiven Services home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ffd84a"/><path d="M6 22l6-7 5 4 9-10" fill="none" stroke="#101418" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      Shiven Services
+    </a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#deploy">Shiven Deploy</a>
+      <a href="#stack">Integrations</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn pri" href="https://forms.gle/RVmML2QtYeWJiaBc6" target="_blank" rel="noopener">Join early access</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <h1>Trading technology for Indian F&amp;O markets</h1>
+      <p class="lead">Shiven Services builds production-grade Python trading engines integrated with Fyers and Zerodha APIs. We deploy and operate automated strategies on NIFTY options, and provide algorithm hosting infrastructure for retail F&amp;O traders across India.</p>
+      <div class="ctas">
+        <a class="btn pri" href="https://forms.gle/RVmML2QtYeWJiaBc6" target="_blank" rel="noopener">Join the Shiven Deploy waitlist</a>
+        <a class="btn sec" href="#services">See what we build</a>
+      </div>
+      <ul class="chips" aria-label="Focus areas">
+        <li>NIFTY options</li><li>Fyers API</li><li>Zerodha Kite Connect</li><li>Python</li><li>Managed hosting</li>
+      </ul>
+    </div>
+    <div>
+      <div class="term" role="img" aria-label="Illustration of a trading engine terminal showing a NIFTY price chart and an engine log">
+        <svg viewBox="0 0 640 440" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="area" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd84a" stop-opacity=".35"/><stop offset="1" stop-color="#ffd84a" stop-opacity="0"/></linearGradient>
+          </defs>
+          <rect width="640" height="440" fill="#101418"/>
+          <rect width="640" height="40" fill="#171d23"/>
+          <circle cx="22" cy="20" r="6" fill="#ff5f57"/><circle cx="42" cy="20" r="6" fill="#febc2e"/><circle cx="62" cy="20" r="6" fill="#28c840"/>
+          <text x="320" y="25" text-anchor="middle" fill="#8b96a1" font-family="Manrope,sans-serif" font-size="13">shiven-engine · NIFTY</text>
+          <g stroke="#232b33">
+            <line x1="24" y1="90" x2="616" y2="90"/><line x1="24" y1="150" x2="616" y2="150"/><line x1="24" y1="210" x2="616" y2="210"/><line x1="24" y1="270" x2="616" y2="270"/>
+          </g>
+          <!-- candles -->
+          <g id="candles"></g>
+          <path id="ma" fill="none" stroke="#ffd84a" stroke-width="2.5" stroke-linejoin="round"/>
+          <path id="maArea" fill="url(#area)"/>
+          <text x="28" y="72" fill="#e6ebf0" font-family="Manrope,sans-serif" font-weight="700" font-size="16">NIFTY 50 · 5 min</text>
+          <rect x="24" y="300" width="592" height="116" rx="10" fill="#171d23"/>
+          <g font-family="ui-monospace,Menlo,Consolas,monospace" font-size="13">
+            <text x="40" y="328" fill="#7ee2a8">● engine running</text>
+            <text x="40" y="352" fill="#8b96a1">09:15  session open · feeds connected</text>
+            <text x="40" y="376" fill="#8b96a1">09:20  signal check · rules evaluated</text>
+            <text x="40" y="400" fill="#e6ebf0">09:20  order routed to broker API <tspan fill="#ffd84a">✓</tspan></text>
+          </g>
+        </svg>
+      </div>
+      <p class="note">Illustration only. Not real market data or trading results.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap">
+    <h2>What we do</h2>
+    <p style="margin-top:14px;color:var(--mute);font-size:18px">Three things, done properly: build the engine, run the strategy, host the infrastructure.</p>
+    <div class="svc">
+      <article>
+        <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#ffd84a"/><path d="M14 16l-5 6 5 6M30 16l5 6-5 6M25 13l-6 18" fill="none" stroke="#101418" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        <h3>Python trading engines</h3>
+        <p>Production-grade engines written in Python and wired directly into broker APIs, built to run through full market sessions.</p>
+        <ul><li>Fyers and Zerodha integration</li><li>Order, position and risk handling</li><li>Logging you can audit</li></ul>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#ffd84a"/><path d="M10 30l8-9 6 5 10-12" fill="none" stroke="#101418" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/><circle cx="34" cy="14" r="2.6" fill="#101418"/></svg>
+        <h3>Automated NIFTY options strategies</h3>
+        <p>We deploy and operate rule-based strategies on NIFTY options, so execution follows the rules every session without manual clicks.</p>
+        <ul><li>Strategy deployment</li><li>Day-to-day operation</li><li>Monitoring during market hours</li></ul>
+      </article>
+      <article>
+        <svg class="ic" viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="10" fill="#ffd84a"/><rect x="11" y="12" width="22" height="8" rx="2" fill="none" stroke="#101418" stroke-width="2.6"/><rect x="11" y="24" width="22" height="8" rx="2" fill="none" stroke="#101418" stroke-width="2.6"/><circle cx="16" cy="16" r="1.6" fill="#101418"/><circle cx="16" cy="28" r="1.6" fill="#101418"/></svg>
+        <h3>Algorithm hosting</h3>
+        <p>Hosting infrastructure for retail F&amp;O traders across India: your algorithm runs on managed servers instead of your laptop.</p>
+        <ul><li>Always-on during market hours</li><li>No servers to set up yourself</li><li>Launching as Shiven Deploy</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band deploy" id="deploy">
+  <div class="wrap">
+    <div>
+      <h2>Shiven Deploy — early access</h2>
+      <p style="font-size:18px">Managed algorithm hosting for Indian F&amp;O traders. Take 2 minutes to help us shape the launch.</p>
+      <div class="offer" style="margin-top:32px">
+        <div class="big">50% off</div>
+        <p>the first 3 months for early respondents.</p>
+      </div>
+      <a class="btn" href="https://forms.gle/RVmML2QtYeWJiaBc6" target="_blank" rel="noopener">Join the waitlist</a>
+    </div>
+    <div>
+      <h3 style="font-size:22px">How it will work</h3>
+      <ol class="steps">
+        <li><b>1</b><span><strong>Tell us about your strategy</strong>The 2-minute waitlist form covers your broker, instruments and how you trade today.</span></li>
+        <li><b>2</b><span><strong>Connect your broker</strong>Fyers or Zerodha, through their official APIs.</span></li>
+        <li><b>3</b><span><strong>We deploy your algorithm</strong>It runs on managed infrastructure, not on your home PC.</span></li>
+        <li><b>4</b><span><strong>It runs every session</strong>Monitored through market hours, with logs you can review.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="stack">
+  <div class="wrap">
+    <h2>Built on the tools Indian traders already use</h2>
+    <div class="stackrow">
+      <div><strong>Fyers</strong><span>Broker API integration</span></div>
+      <div><strong>Zerodha</strong><span>Kite Connect integration</span></div>
+      <div><strong>NIFTY</strong><span>Options strategies</span></div>
+      <div><strong>Python</strong><span>Engine language</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band faq" id="faq" style="background:var(--panel)">
+  <div class="wrap">
+    <div>
+      <h2>Questions</h2>
+      <p style="margin-top:14px;color:var(--mute)">Anything else? Email us at <a href="mailto:lordshivenservices@gmail.com">lordshivenservices@gmail.com</a>.</p>
+    </div>
+    <div>
+      <details><summary>Which brokers do you support?</summary><p>Fyers and Zerodha, through their official APIs.</p></details>
+      <details><summary>Which markets do you work with?</summary><p>Indian F&amp;O markets, with a focus on NIFTY options.</p></details>
+      <details><summary>What is Shiven Deploy?</summary><p>Our managed algorithm hosting service for retail F&amp;O traders in India. It is in early access now; join the waitlist to help shape the launch.</p></details>
+      <details><summary>What is the early-access offer?</summary><p>Early respondents to the waitlist get 50% off the first 3 months of Shiven Deploy.</p></details>
+      <details><summary>Where are you based?</summary><p>Amravati, Maharashtra, India. We work with traders across India.</p></details>
+      <details><summary>How do I contact you?</summary><p>Email <a href="mailto:lordshivenservices@gmail.com">lordshivenservices@gmail.com</a>, or join the waitlist through the early-access form.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <a class="logo" href="#top">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#ffd84a"/><path d="M6 22l6-7 5 4 9-10" fill="none" stroke="#101418" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        Shiven Services
+      </a>
+      <p style="margin-top:12px">Trading technology for Indian F&amp;O markets.</p>
+    </div>
+    <div>
+      <h3>Explore</h3>
+      <ul><li><a href="#services">Services</a></li><li><a href="#deploy">Shiven Deploy</a></li><li><a href="#faq">FAQ</a></li></ul>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <ul><li><a href="mailto:lordshivenservices@gmail.com">lordshivenservices@gmail.com</a></li><li>Amravati, Maharashtra, India</li><li><a href="https://forms.gle/RVmML2QtYeWJiaBc6" target="_blank" rel="noopener">Join early access</a></li></ul>
+    </div>
+    <div class="risk">
+      <p>Trading in futures and options involves substantial risk of loss and is not suitable for every investor. Automated trading does not guarantee profits. Shiven Services provides technology and infrastructure; nothing on this website is investment advice.</p>
+      <p style="margin-top:10px">© 2026 Shiven Services</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  // Illustrative candles for the hero terminal (not market data)
+  const ns='http://www.w3.org/2000/svg', g=document.getElementById('candles');
+  const n=30, x0=32, w=584/n; let p=170, pts=[];
+  const seq=[4,-6,8,3,-4,10,-3,6,5,-8,2,9,-2,7,-5,4,8,-3,6,2,-7,9,5,-2,7,-4,8,3,6,4];
+  for(let i=0;i<n;i++){
+    const o=p, c=p-seq[i]*1.6, hi=Math.min(o,c)-4-(i%3)*2, lo=Math.max(o,c)+4+(i%4)*2, up=c<o, x=x0+i*w;
+    const col=up?'#7ee2a8':'#ff6b6b';
+    const l=document.createElementNS(ns,'line');
+    Object.entries({x1:x+w/2,x2:x+w/2,y1:hi,y2:lo,stroke:col,'stroke-width':1.5}).forEach(([k,v])=>l.setAttribute(k,v));
+    const r=document.createElementNS(ns,'rect');
+    Object.entries({x:x+w*.2,width:w*.6,y:Math.min(o,c),height:Math.max(2,Math.abs(c-o)),fill:col,rx:1.5}).forEach(([k,v])=>r.setAttribute(k,v));
+    g.append(l,r); pts.push([x+w/2,(o+c)/2]); p=c;
+  }
+  const ma=pts.map((q,i)=>{const s=pts.slice(Math.max(0,i-4),i+1);return [q[0],s.reduce((a,b)=>a+b[1],0)/s.length]});
+  const d=ma.map((q,i)=>(i?'L':'M')+q[0].toFixed(1)+' '+q[1].toFixed(1)).join(' ');
+  document.getElementById('ma').setAttribute('d',d);
+  document.getElementById('maArea').setAttribute('d',d+` L${ma.at(-1)[0]} 280 L${ma[0][0]} 280 Z`);
+}
+</script>
+</body>
+</html>
